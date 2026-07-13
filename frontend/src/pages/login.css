@@ -1,0 +1,89 @@
+@import url('https://fonts.googleapis.com/css2?family=Caprasimo&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Poppins&family=Shrikhand&family=Titan+One&display=swap');
+
+
+.container-ingresar {
+  width: 100%;
+  height: 100vh;
+  overflow: hidden;
+  background-color: rgba(119, 119, 119);
+}
+
+
+.formulario-ingreso {
+  flex: 1;
+  max-width: 500px;
+  background-color: #ffffff;
+  padding: 2rem;
+  margin-left: 2rem; 
+  border-right: 1px solid #dee2e6;
+  box-shadow: 2px 0 10px rgba(0, 0, 0, 0.05);
+  border-radius: 10px;
+  margin: 1% 4%;
+}
+
+.titulo-ingresar {
+  font-size: 1.8rem;
+  font-weight: bold;
+}
+
+.input-titulos {
+  font-weight: 500;
+  margin-bottom: 5px;
+  display: block;
+}
+
+
+.ojo {
+  font-size: 1.2rem;
+  cursor: pointer;
+  color: #6c757d;
+}
+
+
+.link-registrar {
+  color: #0d6efd;
+  text-decoration: none;
+}
+
+.link-registrar:hover {
+  text-decoration: underline;
+}
+
+
+.imagen-contenedor {
+  flex: 1;
+  background-color: rgba(119, 119, 119);
+}
+
+.imagen-login {
+  object-fit: contain; 
+  padding: 1rem; 
+}
+
+@media (max-width: 768px) {
+  .container-ingresar {
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: auto;
+  }
+
+  .formulario-ingreso {
+    width: 90%;
+    margin: 2rem 2rem;
+    border: none;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  }
+
+  .imagen-contenedor {
+    width: 100%;
+    height: auto;
+    order: -1; 
+  }
+
+  .imagen-login {
+    width: 100%;
+    height: auto;
+    padding: 1rem;
+  }
+}
